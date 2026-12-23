@@ -1,6 +1,8 @@
 # ¿Cuánta gente irá al partido?
 
-Modelo de asistencia a un estadio de fútbol. Nació en el **VII Merkle Datathon** (mayo de 2026), con datos del Real Sporting de Gijón, en un equipo de cinco personas. Recibimos el **premio a la mejor predicción**.
+Modelo de asistencia a un estadio de fútbol. Nació en el **VII Merkle Datathon** (mayo de 2026), con datos del Real Sporting de Gijón, en un equipo de cinco personas. Recibimos el **premio a la mejor predicción**, que valora la precisión y la solidez de los métodos.
+
+El reto duró una jornada, con siete equipos y 35 participantes. Tenía tres partes: buscar relaciones entre variables, prever la asistencia a los seis últimos partidos de la temporada 2025-2026 y proponer una idea de negocio. Merkle resume lo que encontraron los equipos en [esta página](https://www.merkle.com/es/merkle-now/ebooks/2026/lo-que-cuentan-los-datos.html).
 
 **Los datos de este repositorio son ficticios.** Los del datathon no se publican, así que las cifras de aquí no son las del concurso.
 
